@@ -1,2 +1,3 @@
 # apnacollege-demo
-this is my firdtv git repository.
+this is my first git repository.
+Author - Sorabh pandey
